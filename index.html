@@ -11,7 +11,7 @@
 <meta property="og:image" content="https://getshrooms.app/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="SHROOMS. Find what you love. Make it happen. Now in beta on TestFlight.">
+<meta property="og:image:alt" content="SHROOMS. Find what you love. Make it happen.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SHROOMS | Who taught you what to want?">
 <meta name="twitter:description" content="An AI-powered cognitive, career & lifestyle architecture engine. Input 83 behavioral data points to map your internal wiring, optimize your daily habits, and simulate your highest-probability path.">
@@ -39,8 +39,8 @@
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KD65HXVJ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <header class="shell">
-<a class="wordmark" href="./">SHROOMS<span class="beta-badge">BETA</span></a>
-<nav aria-label="Main"><a href="#preview">Inside the app</a><a class="reviews-nav" href="#reviews">Perspectives</a><a href="blog/">Blog</a><a class="store-link" href="https://testflight.apple.com/join/9Ne3qGrx">Get the app ↘</a></nav>
+<a class="wordmark" href="./">SHROOMS</a>
+<nav aria-label="Main"><a href="#preview" data-t="nav-inside">Inside the app</a><a class="reviews-nav" href="#reviews" data-t="nav-persp">Perspectives</a><a href="blog/">Blog</a><a class="store-link" href="https://testflight.apple.com/join/9Ne3qGrx" data-t="nav-get">Get the app ↘</a></nav><div class="lang-toggle" style="display:flex;gap:8px;margin-left:14px"><button id="btn-en" onclick="setLang('en')" style="padding:6px 14px;border-radius:999px;border:1px solid #e8e8e0;background:#e8e8e0;color:#111;font:600 13px 'Instrument Sans',sans-serif;cursor:pointer">EN</button><button id="btn-es" onclick="setLang('es')" style="padding:6px 14px;border-radius:999px;border:1px solid #e8e8e0;background:transparent;color:#e8e8e0;font:600 13px 'Instrument Sans',sans-serif;cursor:pointer">ES</button></div>
 </header>
 <main>
 <section class="hero" aria-labelledby="headline">
@@ -49,10 +49,10 @@
 <canvas class="dither" aria-hidden="true"></canvas>
 <div class="shell stage">
 <div class="hero-copy">
-<p class="hero-kicker vapor-heading">The Technology of Spirituality</p>
-<h1 id="headline"><span>Who taught you</span><em>what to want?</em></h1>
-<p class="lead">Everyone has an opinion about your future. Make room for your own. SHROOMS pairs an AI coach with a personal exploration of your interests and values, then helps you try a direction in real life.</p>
-<a class="button" href="#preview">See how it works <span aria-hidden="true">↓</span></a>
+<p class="hero-kicker vapor-heading" data-t="kicker">The Technology of Spirituality</p>
+<h1 id="headline"><span data-t="h1a">Who taught you</span><em data-t="h1b">what to want?</em></h1>
+<p class="lead" data-t="lead">Everyone has an opinion about your future. Make room for your own. SHROOMS pairs an AI coach with a personal exploration of your interests and values, then helps you try a direction in real life.</p>
+<a class="button" href="#preview"><span data-t="seehow">See how it works</span> <span aria-hidden="true">↓</span></a>
 </div>
 <div class="opening">
 <div class="art"><img src="assets/shrooms.png" width="889" height="950" alt="Glacier-blue mushroom with SHROOMS lettering curled into its stem"></div>
@@ -67,9 +67,9 @@
 </section>
 <section class="stream" id="preview" aria-labelledby="stream-title">
 <div class="shell stream-head">
-<p class="eyebrow">A CAREER ASSESSMENT CALLED THE TRIP</p>
-<h2 id="stream-title">AI Coach for Purpose, Career<br><em>&amp; Daily Habits</em></h2>
-<p class="lead">An AI-powered cognitive, career &amp; lifestyle architecture engine. Input 83 behavioral data points to map your internal wiring, optimize your daily habits, and simulate your highest-probability path.</p>
+<p class="eyebrow" data-t="eyebrow">A CAREER ASSESSMENT CALLED THE TRIP</p>
+<h2 id="stream-title"><span data-t="st1">AI Coach for Purpose, Career</span><br><em data-t="st2">&amp; Daily Habits</em></h2>
+<p class="lead" data-t="slead">An AI-powered cognitive, career &amp; lifestyle architecture engine. Input 83 behavioral data points to map your internal wiring, optimize your daily habits, and simulate your highest-probability path.</p>
 </div>
 <div class="stream-stage">
 <canvas class="stream-canvas" aria-hidden="true"></canvas>
@@ -78,54 +78,54 @@
 <span class="phone-island" aria-hidden="true"></span>
 <div class="device-screen phone-demo">
 <div class="phone-status" aria-hidden="true"><span>9:41</span><span class="phone-signal"><i></i><i></i><i></i><i></i></span></div>
-<p class="demo-label">TRY ONE QUESTION</p>
+<p class="demo-label" data-t="tryone">TRY ONE QUESTION</p>
 <nav class="demo-stages" aria-label="Demo stages">
 <button type="button" aria-pressed="true" aria-controls="demo-trip">The Trip</button>
 <button type="button" aria-pressed="false" aria-controls="demo-reveal">The Reveal</button>
 <button type="button" aria-pressed="false" aria-controls="demo-path">The Path</button>
 </nav>
 <section id="demo-trip">
-<h3>What could you spend an afternoon doing?</h3>
-<fieldset><legend>Choose a sample answer</legend>
-<label><input type="radio" name="demo-interest" value="0"> Figuring out how something works</label>
-<label><input type="radio" name="demo-interest" value="1"> Making something from scratch</label>
-<label><input type="radio" name="demo-interest" value="2"> Helping someone solve a problem</label>
+<h3 data-t="dq">What could you spend an afternoon doing?</h3>
+<fieldset><legend data-t="legend">Choose a sample answer</legend>
+<label><input type="radio" name="demo-interest" value="0"> <span data-t="opt0">Figuring out how something works</span></label>
+<label><input type="radio" name="demo-interest" value="1"> <span data-t="opt1">Making something from scratch</span></label>
+<label><input type="radio" name="demo-interest" value="2"> <span data-t="opt2">Helping someone solve a problem</span></label>
 </fieldset>
-<button class="demo-next" type="button" disabled>See the sample Reveal →</button>
+<button class="demo-next" type="button" disabled data-t="seereveal">See the sample Reveal →</button>
 </section>
 <section id="demo-reveal" hidden>
-<p>A sample result from the app.</p>
+<p data-t="sampleresult">A sample result from the app.</p>
 <a href="assets/reveal.jpg" aria-label="Open full-size sample Reveal"><img src="assets/reveal.jpg" width="459" height="1000" alt="Sample SHROOMS Reveal showing career directions, entry steps, and pay ranges"></a>
 </section>
 <section id="demo-path" hidden>
-<h3>Give one direction a test run.</h3>
-<p>Example first step for exploring research.</p>
-<label class="demo-task"><input type="checkbox"> Pick a question you care about. Spend 20 minutes finding two sources that answer it.</label>
-<p>Afterward, ask yourself which part you’d do again.</p>
+<h3 data-t="pathh">Give one direction a test run.</h3>
+<p data-t="pathp">Example first step for exploring research.</p>
+<label class="demo-task"><input type="checkbox"> <span data-t="task">Pick a question you care about. Spend 20 minutes finding two sources that answer it.</span></label>
+<p data-t="afterward">Afterward, ask yourself which part you’d do again.</p>
 </section>
 </div>
 </div>
 </figure>
 </div>
 <div class="shell stream-legend">
-<div><span>01</span><h3>The noise</h3><p>Parents, feeds, the safe major. Loud, and mostly not yours.</p></div>
-<div><span>02</span><h3>THE TRIP</h3><p>Honest questions about what you’d do if nobody kept score. Try one on the phone.</p></div>
-<div><span>03</span><h3>Three directions</h3><p>Real pay figures, a first step, and a week to see if it fits.</p></div>
+<div><span>01</span><h3 data-t="lg1h">The noise</h3><p data-t="lg1p">Parents, feeds, the safe major. Loud, and mostly not yours.</p></div>
+<div><span>02</span><h3>THE TRIP</h3><p data-t="lg2p">Honest questions about what you’d do if nobody kept score. Try one on the phone.</p></div>
+<div><span>03</span><h3 data-t="lg3h">Three directions</h3><p data-t="lg3p">Real pay figures, a first step, and a week to see if it fits.</p></div>
 </div>
-<div class="shell stream-foot"><button class="demo-motion" type="button" aria-pressed="false">Pause the stream</button></div>
+<div class="shell stream-foot"><button class="demo-motion" type="button" aria-pressed="false" data-t="pause">Pause the stream</button></div>
 </section>
 <section class="social-proof-16" id="reviews" aria-labelledby="sp16-quote-text">
 <div class="shell sp16-container">
 <div class="sp16-featured">
-<div class="sp16-tag"><span>★ ★ ★ ★ ★</span> <span>TESTER PERSPECTIVES</span></div>
-<blockquote class="sp16-quote" id="sp16-quote-text">
+<div class="sp16-tag"><span>★ ★ ★ ★ ★</span> <span data-t="persp">TESTER PERSPECTIVES</span></div>
+<blockquote class="sp16-quote" id="sp16-quote-text" data-t="quote0">
 “It literally nailed my high school career aspirations, so the app is pretty accurate. I always regretted not going into criminal justice. I like the simulation of what potential paths you can take; it’s almost like you can imagine yourself in different lives.”
 </blockquote>
 <div class="sp16-author">
-<div class="sp16-avatar">β</div>
+<div class="sp16-avatar">S</div>
 <div class="sp16-meta">
-<strong>Beta tester</strong>
-<span>Early access · The Reveal</span>
+<strong data-t="tester">Tester</strong>
+<span data-t="earlyreveal">Early access · The Reveal</span>
 </div>
 </div>
 </div>
@@ -133,84 +133,95 @@
 <article class="sp16-card">
 <div class="sp16-card-header">
 <div class="sp16-user">
-<span class="sp16-pic">β</span>
-<div><strong>Beta tester</strong><span>Early access</span></div>
+<span class="sp16-pic">S</span>
+<div><strong data-t="tester">Tester</strong><span data-t="early">Early access</span></div>
 </div>
 <span class="sp16-pill">The Trip</span>
 </div>
-<p>“Questions were a bit repetitive, but it nailed my personality type, and it guessed my current career. What was nice was interacting with those results inside another system.”</p>
+<p data-t="quote1">“Questions were a bit repetitive, but it nailed my personality type, and it guessed my current career. What was nice was interacting with those results inside another system.”</p>
 </article>
 <article class="sp16-card">
 <div class="sp16-card-header">
 <div class="sp16-user">
-<span class="sp16-pic">β</span>
-<div><strong>Beta tester</strong><span>Early access</span></div>
+<span class="sp16-pic">S</span>
+<div><strong data-t="tester">Tester</strong><span data-t="early">Early access</span></div>
 </div>
-<span class="sp16-pill">First Impressions</span>
+<span class="sp16-pill" data-t="pill-first">First Impressions</span>
 </div>
-<p>“Love the design and the name. The opening presentation actually made me a little dizzy, but what a cool concept, and a helpful thing for somebody who might be on the wrong path, or just doesn't know which way to go.”</p>
+<p data-t="quote2">“Love the design and the name. The opening presentation actually made me a little dizzy, but what a cool concept, and a helpful thing for somebody who might be on the wrong path, or just doesn't know which way to go.”</p>
 </article>
 <article class="sp16-card">
 <div class="sp16-card-header">
 <div class="sp16-user">
-<span class="sp16-pic">β</span>
-<div><strong>Beta tester</strong><span>Early access</span></div>
+<span class="sp16-pic">S</span>
+<div><strong data-t="tester">Tester</strong><span data-t="early">Early access</span></div>
 </div>
 <span class="sp16-pill">The Shaman</span>
 </div>
-<p>“Unlike any other AI coach I've tried. The questionnaire was a little annoying and long, but overall good. Not perfect.”</p>
+<p data-t="quote3">“Unlike any other AI coach I've tried. The questionnaire was a little annoying and long, but overall good. Not perfect.”</p>
 </article>
 <article class="sp16-card">
 <div class="sp16-card-header">
 <div class="sp16-user">
-<span class="sp16-pic">β</span>
-<div><strong>Beta tester</strong><span>Early access</span></div>
+<span class="sp16-pic">S</span>
+<div><strong data-t="tester">Tester</strong><span data-t="early">Early access</span></div>
 </div>
-<span class="sp16-pill">Beta Notes</span>
+<span class="sp16-pill" data-t="pill-notes">Notes</span>
 </div>
-<p>“Definitely room for improvement, but a cool app.”</p>
+<p data-t="quote4">“Definitely room for improvement, but a cool app.”</p>
 </article>
 <article class="sp16-card">
 <div class="sp16-card-header">
 <div class="sp16-user">
-<span class="sp16-pic">β</span>
-<div><strong>Beta tester</strong><span>Early access</span></div>
+<span class="sp16-pic">S</span>
+<div><strong data-t="tester">Tester</strong><span data-t="early">Early access</span></div>
 </div>
 <span class="sp16-pill">The Path</span>
 </div>
-<p>“I love what the app represents. I could see myself actually using this, because it was on point. I am such an indecisive person, and seeing which path to take was fun and insightful.”</p>
+<p data-t="quote5">“I love what the app represents. I could see myself actually using this, because it was on point. I am such an indecisive person, and seeing which path to take was fun and insightful.”</p>
 </article>
 <article class="sp16-card">
 <div class="sp16-card-header">
 <div class="sp16-user">
-<span class="sp16-pic">β</span>
-<div><strong>Beta tester</strong><span>Early access</span></div>
+<span class="sp16-pic">S</span>
+<div><strong data-t="tester">Tester</strong><span data-t="early">Early access</span></div>
 </div>
 <span class="sp16-pill">The Shaman</span>
 </div>
-<p>“The data and the AI coach were synchronized correctly, so I could ask about my results. A little glitchy, but overall good. Will keep using!”</p>
+<p data-t="quote6">“The data and the AI coach were synchronized correctly, so I could ask about my results. A little glitchy, but overall good. Will keep using!”</p>
 </article>
 </div>
 </div>
 </section>
 <section class="mushroom-experiment" aria-label="Experimental SHROOMS circuit garden">
 <canvas class="mushroom-field" role="img" aria-label="A low view through digital grass toward a glacier-blue mushroom formed from circuit lines and points, with an eye in its gills."></canvas>
-<div class="garden-caption"><p>THE TECHNOLOGY OF SPIRITUALITY</p><h2>Simulate the possibility.<br>Make the next move.</h2><p class="garden-thought">Your answers and real-world data open three possible directions. Choose one. Your AI coach helps turn it into a step-by-step plan you can act on.</p></div>
+<div class="garden-caption"><p data-t="garden-k">THE TECHNOLOGY OF SPIRITUALITY</p><h2><span data-t="g1">Simulate the possibility.</span><br><span data-t="g2">Make the next move.</span></h2><p class="garden-thought" data-t="garden-p">Your answers and real-world data open three possible directions. Choose one. Your AI coach helps turn it into a step-by-step plan you can act on.</p></div>
 </section>
 <section class="download" id="download" aria-labelledby="download-title">
 <div class="shell">
 <img class="app-art" src="assets/launch-art.jpg" width="1139" height="1134" loading="lazy" alt="SHROOMS app icon: blue mushroom on a bright lime square">
 <div class="download-copy">
 <p class="app-name">SHROOMS</p>
-<h2 id="download-title">Stop dreaming their dream.<br>Wake up to yours.</h2>
-<p>AI Coach for Purpose, Career &amp; Daily Habits</p>
-<p>BETA Testing</p>
-<p><a class="button" href="https://testflight.apple.com/join/9Ne3qGrx">Join the BETA on TestFlight</a></p>
+<h2 id="download-title"><span data-t="d1">Stop dreaming their dream.</span><br><span data-t="d2">Wake up to yours.</span></h2>
+<p data-t="dsub">AI Coach for Purpose, Career &amp; Daily Habits</p>
+<p><a class="button" href="https://testflight.apple.com/join/9Ne3qGrx" data-t="dbtn">Get the app on TestFlight</a></p>
 </div>
 </div>
 </section>
 </main>
-<footer class="shell"><a class="wordmark" href="./"><img src="assets/shrooms.png" alt="">SHROOMS</a><a href="blog/">Blog</a><a href="privacy.html">Privacy</a><a href="#headline">Back to top ↑</a></footer>
-<aside class="floating-download" aria-label="Get SHROOMS"><span class="download-status">BETA testing now open</span><a href="https://testflight.apple.com/join/9Ne3qGrx">Get SHROOMS</a></aside>
+<footer class="shell"><a class="wordmark" href="./"><img src="assets/shrooms.png" alt="">SHROOMS</a><a href="blog/">Blog</a><a href="privacy.html" data-t="fpriv">Privacy</a><a href="#headline" data-t="ftop">Back to top ↑</a></footer>
+<aside class="floating-download" aria-label="Get SHROOMS"><span class="download-status" data-t="fstatus">Now on TestFlight</span><a href="https://testflight.apple.com/join/9Ne3qGrx" data-t="fget">Get SHROOMS</a></aside>
+
+<script>
+var T = {"nav-inside": {"en": "Inside the app", "es": "Dentro de la app"}, "nav-persp": {"en": "Perspectives", "es": "Perspectivas"}, "nav-get": {"en": "Get the app ↘", "es": "Descarga la app ↘"}, "kicker": {"en": "The Technology of Spirituality", "es": "La tecnología de la espiritualidad"}, "h1a": {"en": "Who taught you", "es": "¿Quién te enseñó"}, "h1b": {"en": "what to want?", "es": "qué querer?"}, "lead": {"en": "Everyone has an opinion about your future. Make room for your own. SHROOMS pairs an AI coach with a personal exploration of your interests and values, then helps you try a direction in real life.", "es": "Todo el mundo tiene una opinión sobre tu futuro. Haz espacio para la tuya. SHROOMS combina un coach de IA con una exploración personal de tus intereses y valores, y luego te ayuda a probar una dirección en la vida real."}, "seehow": {"en": "See how it works", "es": "Mira cómo funciona"}, "eyebrow": {"en": "A CAREER ASSESSMENT CALLED THE TRIP", "es": "UNA EVALUACIÓN DE CARRERA LLAMADA THE TRIP"}, "st1": {"en": "AI Coach for Purpose, Career", "es": "Coach de IA para Propósito, Carrera"}, "st2": {"en": "& Daily Habits", "es": "& Hábitos Diarios"}, "slead": {"en": "An AI-powered cognitive, career & lifestyle architecture engine. Input 83 behavioral data points to map your internal wiring, optimize your daily habits, and simulate your highest-probability path.", "es": "Un motor de arquitectura cognitiva, profesional y de estilo de vida impulsado por IA. Ingresa 83 datos de comportamiento para mapear tu cableado interno, optimizar tus hábitos diarios y simular tu camino de mayor probabilidad."}, "tryone": {"en": "TRY ONE QUESTION", "es": "PRUEBA UNA PREGUNTA"}, "dq": {"en": "What could you spend an afternoon doing?", "es": "¿En qué podrías pasar una tarde?"}, "legend": {"en": "Choose a sample answer", "es": "Elige una respuesta de ejemplo"}, "opt0": {"en": "Figuring out how something works", "es": "Descubrir cómo funciona algo"}, "opt1": {"en": "Making something from scratch", "es": "Crear algo desde cero"}, "opt2": {"en": "Helping someone solve a problem", "es": "Ayudar a alguien a resolver un problema"}, "seereveal": {"en": "See the sample Reveal →", "es": "Ver el Reveal de ejemplo →"}, "sampleresult": {"en": "A sample result from the app.", "es": "Un resultado de ejemplo de la app."}, "pathh": {"en": "Give one direction a test run.", "es": "Pon a prueba una dirección."}, "pathp": {"en": "Example first step for exploring research.", "es": "Primer paso de ejemplo para explorar la investigación."}, "task": {"en": "Pick a question you care about. Spend 20 minutes finding two sources that answer it.", "es": "Elige una pregunta que te importe. Dedica 20 minutos a encontrar dos fuentes que la respondan."}, "afterward": {"en": "Afterward, ask yourself which part you’d do again.", "es": "Después, pregúntate qué parte repetirías."}, "lg1h": {"en": "The noise", "es": "El ruido"}, "lg1p": {"en": "Parents, feeds, the safe major. Loud, and mostly not yours.", "es": "Padres, redes, la carrera segura. Mucho ruido, y casi nada tuyo."}, "lg2p": {"en": "Honest questions about what you’d do if nobody kept score. Try one on the phone.", "es": "Preguntas honestas sobre lo que harías si nadie llevara la cuenta. Prueba una en el teléfono."}, "lg3h": {"en": "Three directions", "es": "Tres direcciones"}, "lg3p": {"en": "Real pay figures, a first step, and a week to see if it fits.", "es": "Cifras reales de pago, un primer paso y una semana para ver si encaja."}, "pause": {"en": "Pause the stream", "es": "Pausar el flujo"}, "persp": {"en": "TESTER PERSPECTIVES", "es": "PERSPECTIVAS DE TESTERS"}, "quote0": {"en": "“It literally nailed my high school career aspirations, so the app is pretty accurate. I always regretted not going into criminal justice. I like the simulation of what potential paths you can take; it’s almost like you can imagine yourself in different lives.”", "es": "“Literalmente acertó mis aspiraciones profesionales de la escuela secundaria, así que la app es bastante precisa. Siempre lamenté no dedicarme a la justicia penal. Me gusta la simulación de los posibles caminos que puedes tomar; es casi como imaginarte en vidas diferentes.”"}, "quote1": {"en": "“Questions were a bit repetitive, but it nailed my personality type, and it guessed my current career. What was nice was interacting with those results inside another system.”", "es": "“Las preguntas fueron un poco repetitivas, pero acertó mi tipo de personalidad y adivinó mi carrera actual. Lo bueno fue interactuar con esos resultados dentro de otro sistema.”"}, "quote2": {"en": "“Love the design and the name. The opening presentation actually made me a little dizzy, but what a cool concept, and a helpful thing for somebody who might be on the wrong path, or just doesn't know which way to go.”", "es": "“Me encanta el diseño y el nombre. La presentación inicial me mareó un poco, pero qué concepto tan genial, y algo tan útil para alguien que puede estar en el camino equivocado, o que simplemente no sabe hacia dónde ir.”"}, "quote3": {"en": "“Unlike any other AI coach I've tried. The questionnaire was a little annoying and long, but overall good. Not perfect.”", "es": "“A diferencia de cualquier otro coach de IA que he probado. El cuestionario fue un poco molesto y largo, pero en general bueno. No perfecto.”"}, "quote4": {"en": "“Definitely room for improvement, but a cool app.”", "es": "“Definitivamente hay espacio para mejorar, pero es una app genial.”"}, "quote5": {"en": "“I love what the app represents. I could see myself actually using this, because it was on point. I am such an indecisive person, and seeing which path to take was fun and insightful.”", "es": "“Me encanta lo que la app representa. Podría verme usándola de verdad, porque fue muy acertada. Soy una persona muy indecisa, y ver qué camino tomar fue divertido y revelador.”"}, "quote6": {"en": "“The data and the AI coach were synchronized correctly, so I could ask about my results. A little glitchy, but overall good. Will keep using!”", "es": "“Los datos y el coach de IA estaban sincronizados correctamente, así que pude preguntar sobre mis resultados. Un poco inestable, pero en general bien. ¡Seguiré usándola!”"}, "tester": {"en": "Tester", "es": "Tester"}, "early": {"en": "Early access", "es": "Acceso temprano"}, "earlyreveal": {"en": "Early access · The Reveal", "es": "Acceso temprano · The Reveal"}, "pill-first": {"en": "First Impressions", "es": "Primeras impresiones"}, "pill-notes": {"en": "Notes", "es": "Notas"}, "garden-k": {"en": "THE TECHNOLOGY OF SPIRITUALITY", "es": "LA TECNOLOGÍA DE LA ESPIRITUALIDAD"}, "g1": {"en": "Simulate the possibility.", "es": "Simula la posibilidad."}, "g2": {"en": "Make the next move.", "es": "Da el siguiente paso."}, "garden-p": {"en": "Your answers and real-world data open three possible directions. Choose one. Your AI coach helps turn it into a step-by-step plan you can act on.", "es": "Tus respuestas y datos del mundo real abren tres direcciones posibles. Elige una. Tu coach de IA te ayuda a convertirla en un plan paso a paso que puedes llevar a cabo."}, "d1": {"en": "Stop dreaming their dream.", "es": "Deja de soñar el sueño de otros."}, "d2": {"en": "Wake up to yours.", "es": "Despierta al tuyo."}, "dsub": {"en": "AI Coach for Purpose, Career & Daily Habits", "es": "Coach de IA para Propósito, Carrera y Hábitos Diarios"}, "dbtn": {"en": "Get the app on TestFlight", "es": "Descarga la app en TestFlight"}, "fpriv": {"en": "Privacy", "es": "Privacidad"}, "ftop": {"en": "Back to top ↑", "es": "Volver arriba ↑"}, "fstatus": {"en": "Now on TestFlight", "es": "Ya en TestFlight"}, "fget": {"en": "Get SHROOMS", "es": "Descarga SHROOMS"}};
+function setLang(l){
+  document.querySelectorAll('[data-t]').forEach(function(el){ var k = el.getAttribute('data-t'); if(T[k]) el.textContent = T[k][l]; });
+  document.documentElement.lang = l;
+  var on = 'padding:6px 14px;border-radius:999px;border:1px solid #e8e8e0;background:#e8e8e0;color:#111;font:600 13px \'Instrument Sans\',sans-serif;cursor:pointer';
+  var off = 'padding:6px 14px;border-radius:999px;border:1px solid #e8e8e0;background:transparent;color:#e8e8e0;font:600 13px \'Instrument Sans\',sans-serif;cursor:pointer';
+  document.getElementById('btn-en').style.cssText = l==='en' ? on : off;
+  document.getElementById('btn-es').style.cssText = l==='es' ? on : off;
+}
+</script>
 </body>
 </html>
