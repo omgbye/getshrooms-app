@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Support | SHROOMS</title>
-<meta name="description" content="SHROOMS support: contact email, frequently asked questions, technical help, and links to the privacy policy.">
+<meta name="description" content="SHROOMS support: contact email, frequently asked questions, technical help, and links to the privacy policy. English and Spanish.">
 <link rel="icon" href="assets/shrooms.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,6 +26,11 @@
 </header>
 <main>
 <article class="article shell legal">
+<div style="display:flex;gap:8px;margin:18px 0 4px">
+<button id="btn-en" onclick="setLang('en')" style="padding:7px 16px;border-radius:999px;border:1px solid #1c1e1a;background:#1c1e1a;color:#fff;font:600 14px 'Instrument Sans',sans-serif;cursor:pointer">English</button>
+<button id="btn-es" onclick="setLang('es')" style="padding:7px 16px;border-radius:999px;border:1px solid #1c1e1a;background:transparent;color:#1c1e1a;font:600 14px 'Instrument Sans',sans-serif;cursor:pointer">Español</button>
+</div>
+<div id="lang-en">
 <p class="blog-kicker">SHROOMS · Support</p>
 <h1>Support</h1>
 <p class="standfirst">Questions, problems or feedback about SHROOMS? Email us and we will get back to you.</p>
@@ -65,6 +70,58 @@ SHROOMS is designed for ages 16 and older. Mewshi, the AI guide, is available to
 
 <h2>Privacy and terms</h2>
 <p><a href="privacy.html">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple Standard EULA)</a></p>
+</div><div id="lang-es" style="display:none">
+<p class="blog-kicker">SHROOMS · Soporte</p>
+<h1>Soporte</h1>
+<p class="standfirst">¿Preguntas, problemas o comentarios sobre SHROOMS? Escríbenos por correo y te responderemos.</p>
+
+<h2>Contacto</h2>
+<p>Correo: <a href="mailto:omgmiami@gmail.com">omgmiami@gmail.com</a><br>
+SHROOMS es operado por Angel Reyes, 1111 Lincoln Road, Miami Beach, FL 33139.</p>
+
+<h2>Preguntas frecuentes</h2>
+<p><strong>¿SHROOMS es gratis?</strong><br>
+Sí. THE TRIP, tu Reveal y todo lo que sigue son gratis. No hay suscripción, ni muro de pago, ni nada bloqueado.</p>
+<p><strong>¿Necesito una cuenta?</strong><br>
+No. No hay cuenta, ni inicio de sesión, ni se necesita un correo electrónico para usar la app. La app te pide tu nombre, para personalizar tu perfil, y tu edad. Ambos se quedan en tu dispositivo.</p>
+<p><strong>¿Dónde se guardan mis datos?</strong><br>
+En tu dispositivo. Tus respuestas, resultados, reflexiones y tu perfil se guardan en la app en tu teléfono, y no los recibimos. Todos los detalles están en la <a href="privacy-es.html">Política de Privacidad</a>.</p>
+<p><strong>¿Cómo borro todo?</strong><br>
+La app tiene controles de borrado en sus ajustes que eliminan tu estado guardado, tus claves de recuperación y tus imágenes gestionadas. Desinstalar la app también elimina sus datos en el dispositivo.</p>
+<p><strong>¿Qué es Mewshi?</strong><br>
+Mewshi es la guía de IA opcional de la app, disponible para personas de 18 años o más. Está apagada a menos que la actives, y solo recibe lo que describe la Política de Privacidad.</p>
+<p><strong>¿Qué es Compare?</strong><br>
+Compare muestra perfiles ficticios proporcionados por la app, etiquetados como ejemplos. Las comparaciones se calculan en tu dispositivo. No hay perfiles de usuarios reales, solicitudes ni seguidores.</p>
+<p><strong>¿Qué es Compass?</strong><br>
+Compass conecta tu dirección con lugares, programas y oportunidades cercanos. Usa tu ubicación aproximada, solo mientras lo usas, como se describe en la Política de Privacidad.</p>
+<p><strong>¿Para qué edades es SHROOMS?</strong><br>
+SHROOMS está diseñado para edades de 16 años en adelante. Mewshi, la guía de IA, está disponible para usuarios de 18 años o más.</p>
+
+<h2>Suscripciones y cancelación</h2>
+<p>SHROOMS no tiene suscripción, así que no hay nada que cancelar, renovar o gestionar. Todo en la app es gratis. Si algún día se introduce una suscripción, esta página y la app lo dirán claramente antes de que se cobre algo.</p>
+
+<h2>Soporte técnico</h2>
+<ul>
+<li><strong>La app no abre o se cierra:</strong> actualiza SHROOMS a la última versión, reinicia tu teléfono e inténtalo de nuevo.</li>
+<li><strong>No llegan los recordatorios:</strong> revisa que las notificaciones de SHROOMS estén permitidas en los Ajustes de tu teléfono.</li>
+<li><strong>Compass no encuentra tu zona:</strong> revisa que el permiso de ubicación esté concedido mientras usas la app, o escribe tu ciudad o código postal.</li>
+<li><strong>¿Sigues atascado?</strong> escribe a <a href="mailto:omgmiami@gmail.com">omgmiami@gmail.com</a> con el modelo de tu teléfono, tu versión de iOS y qué estabas haciendo cuando ocurrió el problema.</li>
+</ul>
+
+<h2>Privacidad y términos</h2>
+<p><a href="privacy-es.html">Política de Privacidad</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Términos de Uso (EULA estándar de Apple)</a></p>
+</div>
+<script>
+function setLang(l){
+  document.getElementById('lang-en').style.display = l==='en' ? '' : 'none';
+  document.getElementById('lang-es').style.display = l==='es' ? '' : 'none';
+  document.documentElement.lang = l;
+  var on = 'padding:7px 16px;border-radius:999px;border:1px solid #1c1e1a;background:#1c1e1a;color:#fff;font:600 14px \'Instrument Sans\',sans-serif;cursor:pointer';
+  var off = 'padding:7px 16px;border-radius:999px;border:1px solid #1c1e1a;background:transparent;color:#1c1e1a;font:600 14px \'Instrument Sans\',sans-serif;cursor:pointer';
+  document.getElementById('btn-en').style.cssText = l==='en' ? on : off;
+  document.getElementById('btn-es').style.cssText = l==='es' ? on : off;
+}
+</script>
 
 </article>
 </main>
